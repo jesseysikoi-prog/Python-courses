@@ -74,7 +74,7 @@ check_button = Button(
     text="Check My Routine",
     command=check_routine
 )
-check_button.pack(pady=10)
+check_button.pack(pady=10)][]
  
 # Start the Tkinter event loop
 window.mainloop()
